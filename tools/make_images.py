@@ -35,6 +35,8 @@ IMAGES = {
     "e4-pan-am-moon": ("e4/short/thumbnail_published_tickets_moon.jpg", None, [480, 752], "jpg"),
     "e6-too-cheap-to-meter": ("e6/stills/S3_meter_2026_3d10e951.png", (0, 700, 1520, 1555), [480, 752], "jpg"),
     # Voyager still is the J10 night-sky still (Higgsfield, 1344x752), copied to this path.
+    # E9 still: the top of the published P09 podcast cover (YouTube thumbnail, 1280x720), DOT and the EP 9 clock.
+    "e9-fifteen-hour-week": ("e9/podcast/thumbnail_published.jpg", (280, 0, 1000, 405), [480, 720], "jpg"),
     "special-voyager-light-day": ("specials/voyager-light-day/stills/J10_1977_voyager_golden_record_6a1400ce.png", None, [480, 752], "jpg"),
     # E7 episode card is the same 16:9 still as telegraph-e7-herbert-simon
     # (workshop file 15_e7_herbert_simon.png); rebuild those 480/752 sizes together.
