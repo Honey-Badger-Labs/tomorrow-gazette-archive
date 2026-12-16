@@ -83,6 +83,16 @@ e7-machine-any-job:
   width: 752
   height: 421
   alt: "Illustration: a 1960s computer room and chessboard, for the episode on Herbert Simon's 1960 prediction that machines would do any work a person can do."
+e8-hands-off-highways:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration: Vera Tomorrow at the news desk with DOT, a chrome sphere with one teal eye, floating beside her, under the title card Hands-off Highways: Did that road ever arrive?"
+special-hilbert-alarm-clock:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration: Vera Tomorrow, smiling at the news desk behind a chrome microphone, under the title card Hilbert, 1919: Riemann, in his lifetime."
 special-voyager-light-day:
   widths: [480, 752]
   width: 752

@@ -15,3 +15,5 @@ e6-too-cheap-to-meter:
   image: e6-too-cheap-to-meter
 e7-machine-any-job:
   image: e7-machine-any-job
+e8-hands-off-highways:
+  image: e8-hands-off-highways
