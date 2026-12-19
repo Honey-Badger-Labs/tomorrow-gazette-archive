@@ -21,6 +21,9 @@ since:
     sources: [S2]
   - fact: In November 2026 OpenAI released GPT-6.2 Astra and Google released Gemini 4 Neon, both described by their makers as faster or more capable AI models; neither announcement says anything about shorter working weeks.
     sources: [S3, S4]
+# Its stop on the Journey Through Tomorrow page (docs/episode-schema.md).
+journey:
+  still: journey-fifteen-hour-week
 verdict: NOT YET
 verdict_reason: Keynes set no date for a fifteen-hour week; his hundred-year horizon was for solving "the economic problem". Even so, UK full-time workers still average 36.6 hours a week, more than double his figure.
 sources:

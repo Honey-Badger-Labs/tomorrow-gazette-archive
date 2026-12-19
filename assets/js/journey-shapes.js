@@ -147,6 +147,5 @@
     const B = new Builder(rng(seed || 7)); (MOTIFS[motif] || MOTIFS.sunburst)(B);
     const out = B.build(n); cache.set(key, out); return out;
   };
-  window.JourneyShapes.clear = () => cache.clear();
   window.JourneyShapes.names = Object.keys(MOTIFS);
 })();
