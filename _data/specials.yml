@@ -81,6 +81,12 @@
     who: President Jimmy Carter, for the Voyager golden record
     when: 1977
     where: Voyager Spacecraft Statement, 29 July 1977
+  # Its stop on the Journey Through Tomorrow page: `fact` is what happened,
+  # `source` is its position in `sources` below (1 = first).
+  journey:
+    still: special-voyager-light-day
+    fact: "NASA's Voyager team said it expected to confirm on 19 November 2026 that Voyager 1 was one light-day from Earth."
+    source: 2
   question: "Voyager 1 became the first human-made object one light-day from Earth. Did the 1977 message on its golden record arrive?"
   verdict: NOT YET
   links:

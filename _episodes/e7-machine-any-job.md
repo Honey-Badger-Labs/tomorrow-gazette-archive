@@ -22,6 +22,9 @@ since:
     sources: [S2]
   - fact: Stanford's Canaries Dashboard, last updated 21 October 2026, tracks employment in a five-year balanced ADP payroll sample by how exposed each job is to AI. For workers aged 22 to 25, employment is trending down for software developers and customer-service staff (both in the most-exposed group) and up for home health aides, whose relational and physical work is among the least exposed. The dashboard measures a correlation with exposure, not proof that AI caused the change.
     sources: [S3]
+# Its stop on the Journey Through Tomorrow page (docs/episode-schema.md).
+journey:
+  still: telegraph-e7-herbert-simon
 verdict: NOT YET
 verdict_reason: Simon predicted that machines could do any work a person can do by 1980, not that they would take every job. Forty-six years after that deadline, they still cannot, and the hands-on, face-to-face care he said people would keep an economic edge in remains among the least exposed to AI.
 sources:
