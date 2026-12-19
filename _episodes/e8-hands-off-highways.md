@@ -22,6 +22,9 @@ since:
     sources: [S2]
   - fact: Waymo runs fully autonomous robotaxis on city streets in about 15 US markets, but it paused its freeway rides after a California DMV order in November 2026.
     sources: [S3, S4]
+# Its stop on the Journey Through Tomorrow page (docs/episode-schema.md).
+journey:
+  still: journey-hands-off-highways
 verdict: PARTLY RIGHT
 verdict_reason: The future arrived in the car, not in the road. Hands-free driving exists on some roads, with the driver watching, and driverless robotaxis serve some cities. The car-and-road automatic motorway that Bel Geddes described, with the road helping to steer, was never built at scale.
 sources:

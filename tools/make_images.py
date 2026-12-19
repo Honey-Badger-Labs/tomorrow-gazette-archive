@@ -96,6 +96,10 @@ JOURNEY_STILLS = {
     "journey-mail-by-missile": "J06_1959_mail_by_missile_eb966d32.png",
     "journey-robot-housemaid": "J08_1964_robot_housemaid_3e1041ae.png",
     "journey-moon-airliner": "J09_1964_moon_airliner_edfdf980.png",
+    # 19 Dec 2026 Higgsfield outputs (same 16:9 1344x752 night-sky series),
+    # saved under these names; the suffix is the Higgsfield job id.
+    "journey-fifteen-hour-week": "1930_fifteen_hour_week_92ce46e9.png",
+    "journey-hands-off-highways": "1940_hands_off_highways_0b526438.png",
 }
 
 
