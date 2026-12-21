@@ -10,6 +10,7 @@ video:
   youtube: https://www.youtube.com/shorts/f6AdoTx0IXI
   teaser_youtube: https://www.youtube.com/shorts/-Rrc7I1MRLc
   podcast_youtube: https://www.youtube.com/watch?v=RT2sYT8QC-w
+podcast_spotify: https://open.spotify.com/episode/6ThLqW68sRaA0rWWzfwGi7
 prediction:
   quote: "Three-hour shifts or a fifteen-hour week may put off the problem for a great while."
   who: John Maynard Keynes
@@ -45,5 +46,4 @@ sources:
     accessed: 2026-12-14
 open_questions:
   - What are the TikTok links for the E9 Short (posted 10 Dec 2026) and the E9 teaser (posted 8 Dec 2026)?
-  - Is the P09 podcast edition on Spotify yet? It is on YouTube, but the public Spotify show page did not list it on 14 Dec 2026.
 ---

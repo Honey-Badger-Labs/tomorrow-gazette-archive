@@ -249,3 +249,28 @@ e9-fifteen-hour-week:
   width: 720
   height: 405
   alt: "Illustration: DOT, a chrome sphere with one teal eye, floats before a porthole onto a city of spires, beside an ON AIR sign and a clock marked EP 9."
+special-f1-vest-pocket-phone:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Vera Tomorrow smiles at the news desk behind a chrome TG microphone, under the title 1926: A Phone in Your Pocket?"
+special-fermi-gamma-ray-sky:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "All-sky map of 450 low-energy gamma-ray sources from NASA's Fermi telescope, with the Milky Way glowing across the middle."
+special-self-correcting-qubit:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration: two spheres compare a plain qubit, its information left at 33%, with a self-correcting qubit, its information left at 98%."
+special-andromeda-stellar-merger:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration: a bloated orange giant star in Andromeda with a small bright companion star at its edge."
+special-massless-excitons:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration: a honeycomb lattice of atom-thin boron nitride with glowing exciton packets, beside a chart of energy against momentum."
