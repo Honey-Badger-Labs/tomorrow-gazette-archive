@@ -145,3 +145,83 @@
       url: https://www.claymath.org/millennium-problems/rules/
     - title: "Hilbert's seventh problem — Wikipedia"
       url: https://en.wikipedia.org/wiki/Hilbert%27s_seventh_problem
+- id: news-2026-fermi-gamma-ray-sky
+  title: "Sixty New Lights in the Gamma-Ray Sky"
+  format: News Sim
+  image: special-fermi-gamma-ray-sky
+  published: 2026-12-16 18:00
+  question: "NASA's Fermi telescope stacked 14 years of low-energy gamma rays (2008 to 2022) into 450 sources. 377 match known objects, mostly blazars, and 60 had never been seen in gamma rays before. What are they? Nobody knows yet."
+  links:
+    youtube: https://www.youtube.com/watch?v=DOg_m5VFf-0
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7719932691243748609
+  sources:
+    - title: "The Second Catalog of Low-Energy Fermi-LAT Sources — Fermi-LAT Collaboration, arXiv:2610.18972"
+      url: https://arxiv.org/abs/2610.18972
+    - title: "Second Fermi-LAT Low-Energy (2FLE) catalogue — NASA Fermi Science Support Center"
+      url: https://fermi.gsfc.nasa.gov/ssc/data/access/lat/2FLE/
+- id: news-2026-self-correcting-qubit
+  title: "The Qubit That Fixes Itself"
+  format: News Sim
+  image: special-self-correcting-qubit
+  published: 2026-12-17 18:00
+  question: "A team at the University of Science and Technology of China built a trapped-ion qubit that corrects its own errors without stopping to measure them. With extra magnetic noise, it lasted about 12 times longer than the best plain qubit."
+  links:
+    youtube: https://www.youtube.com/watch?v=oGxULFNKAYc
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7720303911491489031
+  sources:
+    - title: "Beating the break-even point with autonomous quantum error correction — Nature Physics, published online 23 Oct 2026"
+      url: https://www.nature.com/articles/s41567-026-03486-y
+- id: f1-vest-pocket-phone
+  title: "The Vest-Pocket Phone: Tesla's 1926 Prediction"
+  format: Future Fact Check Short
+  image: special-f1-vest-pocket-phone
+  published: 2026-12-18 18:00
+  prediction:
+    quote: "see and hear one another as perfectly as though we were face to face"
+    who: Nikola Tesla
+    when: 1926
+    where: "'When Woman Is Boss', Collier's, 30 January 1926"
+  question: "In January 1926 Nikola Tesla said we would see and hear one another as perfectly as though face to face, with an instrument a man could carry in his vest pocket. In 2026, the ITU says 84% of people aged 10 and over own a mobile phone."
+  # Its stop on the Journey Through Tomorrow page.
+  journey:
+    label: Pocket phone
+    still: special-f1-vest-pocket-phone
+    fact: "In 2026 the ITU reports that 84% of people aged 10 and over own a mobile phone."
+    source: 3
+  verdict: NAILED IT
+  links:
+    youtube: https://www.youtube.com/shorts/9qrWj8N1o-s
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7720677833286159622
+  sources:
+    - title: "When Woman Is Boss — Nikola Tesla, interviewed by John B. Kennedy, Collier's, 30 Jan 1926 (Tesla Universe)"
+      url: https://teslauniverse.com/nikola-tesla/articles/when-woman-boss
+    - title: "Nikola Tesla Predicted Cellphones in 1926? — Snopes, 9 Sep 2024"
+      url: https://www.snopes.com/fact-check/tesla-predicted-cell-phones/
+    - title: "Facts and Figures 2026 — ITU press release, 3 Nov 2026"
+      url: https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx
+- id: news-2026-andromeda-stellar-merger
+  title: "The Star That Swallowed Its Partner"
+  format: News Sim
+  image: special-andromeda-stellar-merger
+  published: 2026-12-19 18:00
+  question: "In Andromeda, a small star of about 0.7 Suns spiralled into a giant about 350 times the Sun's width. In October 2025 the star flared and threw off about a tenth of the giant's outer layers, and Webb looked just 47 days after the peak."
+  links:
+    youtube: https://www.youtube.com/watch?v=_NnuPyqzFfA
+    tiktok: TBD  # posted 19 Dec 2026; link not yet collected
+  sources:
+    - title: "An inspiral of a star inside a common envelope with its giant companion — Karambelkar et al., Nature, published online 18 Nov 2026"
+      url: https://www.nature.com/articles/s41586-026-11221-z
+    - title: "NASA Data Clinches First-of-Its-Kind Stellar Merger — NASA Science, 18 Nov 2026"
+      url: https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/
+- id: news-2026-massless-excitons
+  title: "The Particle Pair That Moves Like Light"
+  format: News Sim
+  image: special-massless-excitons
+  published: 2026-12-20 18:00
+  question: "About ten years ago Diana Qiu predicted that in a sheet one atom thick, an exciton would move like light. A Yale-led team measured it in a single sheet of boron nitride: the excitons moved at about 100 km a second, far slower than light, but in the same massless way."
+  links:
+    youtube: https://www.youtube.com/watch?v=U1OdVlehPGc
+    tiktok: TBD  # posted 20 Dec 2026; link not yet collected
+  sources:
+    - title: "Direct observation of massless excitons and linear exciton dispersion — Liu, Woo, Wu, Hou, Su & Qiu, Nature Physics, published online 16 Mar 2026"
+      url: https://www.nature.com/articles/s41567-026-03193-8
