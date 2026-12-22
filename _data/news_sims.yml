@@ -1,0 +1,106 @@
+# News Sims: five real-time simulations of a week's space and physics news (Dec 2026).
+# Generated from tg-news-sims data/sources.json and each scene's on-screen honesty label (src/scenes/*.js).
+# aired: the date both YouTube and TikTok show PUBLISHED in Postiz (Dot, tg-news-sims#2, 21 Dec; MARTA 3887: ChatGPT, 22 Dec).
+# links.play / links.youtube / links.tiktok stay empty until a public URL is verified; the page shows only https links.
+
+- id: fermi
+  title: "Fermi’s low-energy gamma-ray sky"
+  aired: 2026-12-16
+  story: "Fermi's 2FLE catalogue: 450 low-energy gamma-ray sources, 60 of them new."
+  label: "Source positions, counts and classes are the real 2FLE catalogue. The photon blur and the Milky Way glow are illustrations."
+  links:
+    play: ""
+    youtube: ""
+    tiktok: ""
+  sources:
+    - title: "The Second Catalog of Low-Energy Fermi-LAT Sources (2FLE)"
+      publisher: "Fermi-LAT Collaboration, arXiv / ApJS"
+      url: https://arxiv.org/abs/2610.18972
+    - title: "2FLE catalogue FITS file (2FLE_psc_v8.fits)"
+      publisher: "NASA Fermi Science Support Center"
+      url: https://fermi.gsfc.nasa.gov/ssc/data/access/lat/2FLE/
+    - title: "A new view of the gamma-ray gap: 14 years of Fermi data reveal around 450 sources"
+      publisher: "Phys.org"
+      url: https://phys.org/news/2026-11-view-gamma-ray-gap-years.html
+    - title: "Clemson researchers help chart two frontiers of the gamma-ray sky"
+      publisher: "Clemson News"
+      url: https://news.clemson.edu/clemson-researchers-help-chart-two-frontiers-of-the-gamma-ray-sky/
+- id: qubit
+  title: "A qubit that corrects itself"
+  aired: 2026-12-17
+  story: "A trapped-ion qubit corrects its own errors without being measured."
+  label: "Illustration of the principle: the arrows and noise are simulated. The lifetimes on the chart are the published measurements."
+  links:
+    play: ""
+    youtube: ""
+    tiktok: ""
+  sources:
+    - title: "Beating the break-even point with autonomous quantum error correction"
+      publisher: "Nature Physics, 23 Oct 2026"
+      url: https://www.nature.com/articles/s41567-026-03486-y
+    - title: "USTC achieves autonomous quantum error correction beyond break-even in an ion trap"
+      publisher: "University of Science and Technology of China news"
+      url: https://news.ustc.edu.cn/info/1048/96718.htm
+    - title: "Team extends a qubit's lifetime, correcting errors without measuring them"
+      publisher: "Phys.org, 17 Nov 2026"
+      url: https://phys.org/news/2026-11-team-qubit-lifetime-errors.html
+- id: bao
+  title: "A star swallows its partner in Andromeda"
+  aired: 2026-12-19
+  story: "A giant star swallows its partner in Andromeda (AT 2025abao)."
+  label: "Illustration: Andromeda, the stars and the shell are drawn, not imaged. Sizes are not to scale and years pass in seconds."
+  links:
+    play: ""
+    youtube: ""
+    tiktok: ""
+  sources:
+    - title: "An inspiral of a star inside a common envelope with its giant companion (AT 2025abao)"
+      publisher: "arXiv / Nature"
+      url: https://arxiv.org/abs/2611.23470
+    - title: "NASA Data Clinches First-of-Its-Kind Stellar Merger"
+      publisher: "NASA Science (Webb), 18 Nov 2026"
+      url: https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/
+    - title: "Columbia Researchers Spot First-of-Its-Kind Stellar Merger"
+      publisher: "Columbia University Astronomy"
+      url: https://www.astro.columbia.edu/news/columbia-researchers-spot-first-its-kind-stellar-merger
+    - title: "For the first time, astronomers witness a stellar crash from beginning to end"
+      publisher: "Caltech / ZTF, 18 Nov 2026"
+      url: https://www.ztf.caltech.edu/new/astronomers-witness-stellar-crash-from-beginning-to-end.html
+    - title: "Two stars in the Andromeda galaxy merged before astronomers' eyes"
+      publisher: "Science News"
+      url: https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao
+- id: exciton
+  title: "Excitons that move like light"
+  aired: 2026-12-20
+  story: "Excitons that move like light in one-atom-thick boron nitride."
+  label: "Illustration: atoms, wave packets and speeds are not to scale. The straight-line energy rule is the measured result."
+  links:
+    play: ""
+    youtube: ""
+    tiktok: ""
+  sources:
+    - title: "Direct observation of massless excitons and linear exciton dispersion"
+      publisher: "Nature Physics (2026)"
+      url: https://www.nature.com/articles/s41567-026-03193-8
+    - title: "Combining their skills, researchers prove a quantum prediction"
+      publisher: "Yale School of Engineering & Applied Science, 18 Nov 2026"
+      url: https://engineering.yale.edu/news-and-events/news/combining-their-skills-researchers-prove-quantum-prediction
+    - title: "Excitons mimic light in atom-thin material, confirming decade-old quantum prediction"
+      publisher: "Phys.org, 20 Nov 2026"
+      url: https://phys.org/news/2026-11-excitons-mimic-atom-thin-material.html
+- id: blackhole
+  title: "A possible black hole in MARTA 3887"
+  aired: 2026-12-21
+  story: "JWST: a possible 3.3-million-Sun black hole in the young galaxy MARTA 3887."
+  label: "Illustration: a simulation of how a black hole bends light, not an image of this one. The galaxy, disc size and colours are artistic."
+  links:
+    play: ""
+    youtube: ""
+    tiktok: ""
+  sources:
+    - title: "MARTA: An overmassive black hole hidden in a young, clumpy, and metal-poor galaxy at z=3.8 (Curti et al., preprint)"
+      publisher: "arXiv"
+      url: https://arxiv.org/abs/2611.00199
+    - title: "JWST finds a possible black hole that grew faster than its host galaxy in the early universe"
+      publisher: "Phys.org"
+      url: https://phys.org/news/2026-11-jwst-black-hole-grew-faster.html
