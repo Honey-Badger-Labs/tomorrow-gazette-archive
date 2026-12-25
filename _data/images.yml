@@ -249,3 +249,52 @@ e9-fifteen-hour-week:
   width: 720
   height: 405
   alt: "Illustration: DOT, a chrome sphere with one teal eye, floats before a porthole onto a city of spires, beside an ON AIR sign and a clock marked EP 9."
+
+# Newsroom crew, held off the archive until the Christmas TV special aired
+# on 24 Dec 2026. Sources are the production stills in
+# characters/newsroom/stills/, plus the on-set lineup from the special.
+newsroom-lineup:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "The Tomorrow Gazette newsroom crew lined up on a teal backdrop: The Honey Badger with a giant brass pen, Quill standing in an inkwell, Ruckus the spring-legged robot, Red Pen with a wrench, The Dream Factory film projector, The Voice microphone, and The Wire Service with a ticker tape."
+newsroom-honey-badger:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "The Honey Badger, an anthropomorphic honey badger in a teal waistcoat and green visor, holding a giant brass fountain pen."
+newsroom-quill:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "Quill, a living feather quill with a smiling face, brass arms, standing in a brass inkwell."
+newsroom-ruckus:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "Ruckus, a small coral tin-toy robot with a glass bubble head, a question-mark antenna, a spring leg and a magnifying glass."
+newsroom-red-pen:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "Red Pen, a tall living red fountain pen with spectacles, a brass tie and a wrench."
+newsroom-dream-factory:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "The Dream Factory, a friendly teal film-projector machine with reel ears, a glowing lens and a smiling face."
+newsroom-the-voice:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "The Voice, an elegant chrome ribbon microphone with a smiling face and a coral bow tie."
+newsroom-wire-service:
+  widths: [480, 752]
+  width: 752
+  height: 1003
+  alt: "The Wire Service, a brass delivery machine with a glass dome head, a tall antenna, a teal satchel and a curling ticker tape."
+newsroom-crew-on-set:
+  widths: [480, 752]
+  width: 752
+  height: 425
+  alt: "The newsroom crew wearing paper crowns on the Christmas-dressed Tomorrow Gazette studio set, with a decorated tree, garlands and the round window onto a city of spires."
