@@ -43,8 +43,8 @@ sources:
     url: https://www.theengineer.co.uk/content/news/aircar-receives-certificate-of-airworthiness
     accessed: 2026-10-16
   - id: S3
-    title: "EHang announces operator certificates for EH216-S"
-    url: https://www.ehang.com/news/1198.html
+    title: "EHang's EH216-S eVTOL operators obtain air operator certificates — GlobeNewswire"
+    url: https://rss.globenewswire.com/news-release/2025/03/30/3051894/0/en/ehang-s-eh216-s-evtol-operators-obtain-air-operator-certificates.html
     accessed: 2026-10-16
   - id: S4
     title: "EHang exports sandbox model to Vietnam amid China delay — Aviation Week"
