@@ -330,3 +330,12 @@ main.wide, .site-footer { max-width: var(--wide); }
 .telegraph-teaser-grid li { margin: 0; border: 4px solid var(--brass); outline: 2px solid var(--navy); border-radius: .5rem; overflow: hidden; background: var(--navy); box-shadow: var(--shadow); }
 .telegraph-teaser-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .telegraph-teaser-grid a:focus-visible { outline: 3px solid var(--coral-ink); outline-offset: 3px; }
+
+/* Newsroom crew, revealed after the 24 Dec 2026 Christmas special. */
+.newsroom-header, .newsroom-onset { margin: 0 0 1.5rem; }
+.newsroom-header img, .newsroom-onset img { width: 100%; height: auto; border: 6px solid var(--brass); outline: 2px solid var(--navy); border-radius: .4rem; box-shadow: var(--shadow); }
+.newsroom-header figcaption, .newsroom-onset figcaption { margin-top: .55rem; font-size: .92rem; color: var(--teal); }
+.newsroom-crew { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+.newsroom-card { margin: 0; background: var(--cream-light); border: 2px solid var(--navy); border-radius: .5rem; overflow: hidden; box-shadow: var(--shadow); }
+.newsroom-card img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-bottom: 4px solid var(--brass); background: var(--teal-deep); }
+.newsroom-card p { margin: 0; padding: .7rem .75rem .85rem; line-height: 1.35; }
