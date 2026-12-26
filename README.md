@@ -39,3 +39,7 @@ tools/check.sh                    # everything CI checks: episode check + tests,
 Read [AGENTS.md](AGENTS.md), [collab/WORKING-AGREEMENT.md](collab/WORKING-AGREEMENT.md) and [ENGINEERING.md](ENGINEERING.md).
 
 This is a public repo. Production files live elsewhere and do not belong here.
+
+## Licence
+
+The code is free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE); commercial use needs a licence from the copyright holder (open an issue to ask). Everything else (text, data, documentation, images and the name) is all rights reserved. [LICENSE-CONTENT.md](LICENSE-CONTENT.md) says exactly which files are which.

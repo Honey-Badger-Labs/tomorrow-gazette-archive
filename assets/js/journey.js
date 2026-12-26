@@ -27,7 +27,7 @@
   const params = new URLSearchParams(location.search);
   const phone = Math.min(screen.width, screen.height) < 700 || (navigator.deviceMemory && navigator.deviceMemory <= 4);
   const DOT_COUNTS = [20000, 60000, 120000];
-  let N = DOT_COUNTS.includes(Number(params.get("dots"))) ? Number(params.get("dots")) : (phone ? 20000 : 60000);
+  const N = DOT_COUNTS.includes(Number(params.get("dots"))) ? Number(params.get("dots")) : (phone ? 20000 : 60000);
   const FIRST_DWELL_MS = Math.max(1500, Number(params.get("firstDwell")) || 10000);
   const DWELL_MS = Math.max(1500, Number(params.get("dwell")) || 6200);
   const MORPH_MS = reduce ? 250 : 1700;
@@ -176,9 +176,6 @@
     note.textContent = s.year === year ? "A prediction from " + year + ": " + title + "." : "Nearest prediction to " + year + ": " + s.year + ", " + title + ".";
     goTo(i);
   });
-  const countBtn = $("journey-count");
-  function setCount(n) { N = n; countBtn.textContent = (n / 1000) + "k dots"; window.JourneyShapes.clear(); makeSeeds(); cpuTo = null; goTo(current, true); }
-  countBtn.addEventListener("click", () => setCount(DOT_COUNTS[(DOT_COUNTS.indexOf(N) + 1) % DOT_COUNTS.length]));
 
   // ---------- layout and drawing ----------
   let layoutY = innerHeight * 0.3, layoutH = innerHeight * 0.45;
@@ -212,7 +209,6 @@
   // ---------- start ----------
   addEventListener("resize", resize);
   buildTicks(); resize(); makeSeeds();
-  countBtn.textContent = (N / 1000) + "k dots";
   const hash = decodeURIComponent(location.hash.slice(1));
   let first = stops.findIndex((s) => s.id === hash);
   if (first < 0 && /^\d{4}$/.test(hash)) first = nearest(Number(hash));
