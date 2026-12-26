@@ -38,6 +38,8 @@ IMAGES = {
     # E8 and the Hilbert bonus use the Short's published YouTube thumbnail (1280x720).
     "e8-hands-off-highways": ("e8/short/thumbnail_published.jpg", None, [480, 752], "jpg"),
     "special-hilbert-alarm-clock": ("specials/hilbert/thumbnail_published.jpg", None, [480, 752], "jpg"),
+    # E9 still: the top of the published P09 podcast cover (YouTube thumbnail, 1280x720), DOT and the EP 9 clock.
+    "e9-fifteen-hour-week": ("e9/podcast/thumbnail_published.jpg", (280, 0, 1000, 405), [480, 720], "jpg"),
     "special-voyager-light-day": ("specials/voyager-light-day/stills/J10_1977_voyager_golden_record_6a1400ce.png", None, [480, 752], "jpg"),
     # E7 episode card is the same 16:9 still as telegraph-e7-herbert-simon
     # (workshop file 15_e7_herbert_simon.png); rebuild those 480/752 sizes together.
@@ -94,6 +96,10 @@ JOURNEY_STILLS = {
     "journey-mail-by-missile": "J06_1959_mail_by_missile_eb966d32.png",
     "journey-robot-housemaid": "J08_1964_robot_housemaid_3e1041ae.png",
     "journey-moon-airliner": "J09_1964_moon_airliner_edfdf980.png",
+    # 19 Dec 2026 Higgsfield outputs (same 16:9 1344x752 night-sky series),
+    # saved under these names; the suffix is the Higgsfield job id.
+    "journey-fifteen-hour-week": "1930_fifteen_hour_week_92ce46e9.png",
+    "journey-hands-off-highways": "1940_hands_off_highways_0b526438.png",
 }
 
 

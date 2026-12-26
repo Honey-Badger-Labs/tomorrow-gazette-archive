@@ -23,6 +23,9 @@ since:
     sources: [S2]
   - fact: Three Mile Island Unit 1, now called the Crane Clean Energy Center, is being restarted. Its power is contracted to Microsoft's data centers, and the owner targets the second half of 2027.
     sources: [S3, S4]
+# Its stop on the Journey Through Tomorrow page (docs/episode-schema.md).
+journey:
+  still: telegraph-e6-too-cheap-to-meter
 verdict: COMPLETELY BONKERS
 verdict_reason: The promise was electricity so cheap it would not be worth metering. Seventy-two years on, every US home is still metered and the forecast price is rising again. The verdict is about the meter only; the debate over whether Strauss meant fission or fusion is covered in the podcast edition.
 sources:

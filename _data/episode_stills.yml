@@ -17,3 +17,5 @@ e7-machine-any-job:
   image: e7-machine-any-job
 e8-hands-off-highways:
   image: e8-hands-off-highways
+e9-fifteen-hour-week:
+  image: e9-fifteen-hour-week

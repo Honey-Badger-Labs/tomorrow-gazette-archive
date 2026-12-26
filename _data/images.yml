@@ -136,6 +136,16 @@ journey-moon-airliner:
   width: 752
   height: 421
   alt: "Illustration: a white and blue airliner with rocket engines flies toward a crescent Moon, watched by people on the terrace of a futuristic terminal."
+journey-fifteen-hour-week:
+  widths: [480, 752]
+  width: 752
+  height: 421
+  alt: "Illustration: a 1930s family at leisure on a moonlit lawn, the mother reading, the father painting, two children at a telescope, beside a quiet factory whose tower clock shows three o'clock."
+journey-hands-off-highways:
+  widths: [480, 752]
+  width: 752
+  height: 421
+  alt: "Illustration: 1940s bubble-topped cars glide along a lit motorway at night toward a city of spires, the driver of the nearest reading a newspaper with his hands off the wheel."
 
 # Photos by Telegraph collage (27 Nov 2026). Built with:
 #   python3 tools/make_images.py --telegraph /path/to/photos-by-telegraph
@@ -234,3 +244,8 @@ telegraph-sub-rocket:
   width: 1280
   height: 720
   alt: "A silver postal rocket with red-tipped fins launches from a surfaced mid-century submarine in choppy seas, a trail of envelopes in its wake, marked Photo by Telegraph, Mail by Rocket, 1959."
+e9-fifteen-hour-week:
+  widths: [480, 720]
+  width: 720
+  height: 405
+  alt: "Illustration: DOT, a chrome sphere with one teal eye, floats before a porthole onto a city of spires, beside an ON AIR sign and a clock marked EP 9."
