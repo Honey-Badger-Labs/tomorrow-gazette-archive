@@ -145,3 +145,100 @@
       url: https://www.claymath.org/millennium-problems/rules/
     - title: "Hilbert's seventh problem — Wikipedia"
       url: https://en.wikipedia.org/wiki/Hilbert%27s_seventh_problem
+
+- id: news-2026-marta-3887-black-hole
+  title: "The Black Hole That Grew Too Fast? A Possible Overmassive Black Hole in MARTA 3887"
+  format: News Sim
+  image: special-marta-3887-black-hole
+  published: 2026-12-21 18:00
+  question: "MARTA 3887 is a small, clumpy galaxy, seen as it was about 12 billion years ago. Webb caught hydrogen gas moving at about 1,270 km a second. The published film says this is probably a black hole of about 3.3 million Suns, about 2.3% of the galaxy's stars, and that the result is one observation, not yet peer-reviewed."
+  links:
+    youtube: https://www.youtube.com/watch?v=3dbQDntDBAE
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7721789053753904385
+  sources:
+    - title: "MARTA: An overmassive black hole hidden in a young, clumpy, and metal-poor galaxy at z~3.8 — Curti et al., arXiv:2611.00199 (preprint, not yet peer-reviewed)"
+      url: https://arxiv.org/abs/2611.00199
+- id: f3-bush-desk-that-remembers
+  title: "A Desk That Remembers: Vannevar Bush's 1945 Prediction"
+  format: Future Fact Check Short
+  image: special-f3-bush-desk-that-remembers
+  published: 2026-12-22 18:00
+  prediction:
+    quote: "a device in which an individual stores all his books, records, and communications"
+    who: Vannevar Bush
+    when: 1945
+    where: "'As We May Think', The Atlantic, July 1945"
+  question: "In July 1945 Vannevar Bush described the memex, a personal store of books, records and communications consulted with exceeding speed. The published Short's verdict is PARTLY RIGHT: the idea landed, and the machine he described was a microfilm desk."
+  journey:
+    label: Memex desk
+    still: special-f3-bush-desk-that-remembers
+    fact: "In 2026 the ITU says 6.3 billion people use the Internet; 2 billion still don't."
+    source: 2
+  verdict: PARTLY RIGHT
+  links:
+    youtube: https://www.youtube.com/shorts/9k_WZRG0YzY
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7722159988944260373
+  sources:
+    - title: "As We May Think — Vannevar Bush, The Atlantic, July 1945 (W3C reproduction)"
+      url: https://www.w3.org/History/1945/vbush/vbush-all.shtml
+    - title: "Facts and Figures 2026 — ITU press release, 3 Nov 2026"
+      url: https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx
+- id: f4-bellamy-credit-card
+  title: "A Novelist Predicted the Credit Card: Edward Bellamy's 1888 Prediction"
+  format: Future Fact Check Short
+  image: special-f4-bellamy-credit-card
+  published: 2026-12-23 18:00
+  prediction:
+    quote: "a credit card issued him with which he procures at the public storehouses"
+    who: Edward Bellamy
+    when: 1888
+    where: "Looking Backward, 2000–1887, chapter 9"
+  question: "In Looking Backward (1888), Edward Bellamy's year-2000 citizens get a credit card to draw their yearly share from public storehouses, with a heavy discount charged for borrowing ahead. The published Short's verdict is PARTLY RIGHT."
+  journey:
+    label: Credit card
+    still: special-f4-bellamy-credit-card
+    fact: "The Federal Reserve says US consumers and businesses made 236.6 billion noncash payments in 2024, and cards were over three quarters of them."
+    source: 2
+  verdict: PARTLY RIGHT
+  links:
+    youtube: https://www.youtube.com/shorts/ytj1B0h4kVU
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7722530654709140756
+  sources:
+    - title: "Looking Backward, 2000–1887, chapter 9 — Edward Bellamy (Wikisource)"
+      url: https://en.wikisource.org/wiki/Looking_Backward,_2000-1887/Chapter_9
+    - title: "Federal Reserve press release, 1 Jul 2026"
+      url: https://www.federalreserve.gov/newsevents/pressreleases/other20260701a.htm
+- id: christmas-2026-carol-from-tomorrow
+  title: "A Christmas Carol from Tomorrow"
+  format: Christmas Special
+  image: special-christmas-carol-from-tomorrow
+  published: 2026-12-24 18:00
+  question: "On Christmas Eve, Vera and DOT follow where Christmas came from, from a conifer forest about 300 million years ago to Christmas in 3026. The special includes a Future Fact Check of the 1970 prediction that a million Picturephone sets would be in use by 1980. The published verdict is PARTLY RIGHT."
+  verdict: PARTLY RIGHT
+  links:
+    youtube: https://www.youtube.com/watch?v=HiXi9RX4ras
+  sources:
+    - title: "Western Electric Products: Picturephone — Bell System Memorial"
+      url: https://memorial.bellsystem.com/telephones-picturephone.html
+    - title: "April 20, 1964: Picturephone Dials Up First Transcontinental Video Call — WIRED"
+      url: https://www.wired.com/2012/04/april-20-1964-picturephone-dials-up-first-transcontinental-video-call/
+    - title: "Giant dragonflies — Natural History Museum"
+      url: https://www.nhm.ac.uk/discover/giant-dragonflies.html
+- id: christmas-2026-jingle-bells
+  title: "Jingle Bells: The Tomorrow Gazette Crew Sings"
+  format: Christmas Song
+  image: special-jingle-bells-crew
+  published: 2026-12-25 18:00
+  question: "The Tomorrow Gazette newsroom sings Jingle Bells. Vera, DOT and the crew wish viewers a merry Christmas."
+  links:
+    youtube: https://www.youtube.com/watch?v=xIwtyG5bFVU
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7723273092507634945
+- id: christmas-2026-silent-night
+  title: "Silent Night: The Tomorrow Gazette Crew Sings"
+  format: Christmas Song
+  image: special-silent-night-crew
+  published: 2026-12-26 18:00
+  question: "The Tomorrow Gazette newsroom sings Silent Night. Vera, DOT and the crew wish viewers a merry Christmas."
+  links:
+    youtube: https://www.youtube.com/watch?v=SBsZUGQ2oqI
+    tiktok: https://www.tiktok.com/@tomorrow.gazette.ai/video/7723644292387917108
