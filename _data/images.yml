@@ -249,3 +249,34 @@ e9-fifteen-hour-week:
   width: 720
   height: 405
   alt: "Illustration: DOT, a chrome sphere with one teal eye, floats before a porthole onto a city of spires, beside an ON AIR sign and a clock marked EP 9."
+
+special-marta-3887-black-hole:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Illustration of a black hole with a bright, tilted accretion disk, labelled Tomorrow Gazette News Sim, MARTA 3887 black hole."
+special-f3-bush-desk-that-remembers:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Thumbnail: 1945, A Desk That Remembers? Vera smiles beside a microfilm desk and DOT, with a PARTLY RIGHT stamp."
+special-f4-bellamy-credit-card:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Thumbnail: 1888, A Novelist Predicted the Credit Card? Vera smiles beside a pasteboard credit card and DOT, with a PARTLY RIGHT stamp."
+special-christmas-carol-from-tomorrow:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "Thumbnail: Vera in a Santa hat beside DOT, above a lunar surface, with the title CHRISTMAS 3026? and Earth in the starry sky."
+special-jingle-bells-crew:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "A Christmas newsroom: a garlanded wooden desk with a TG microphone, and a round window showing a Picturephone call."
+special-silent-night-crew:
+  widths: [480, 752]
+  width: 752
+  height: 423
+  alt: "A Christmas newsroom: a garlanded wooden desk with a TG microphone, and a round window showing someone holding a tablet with a family video call."
