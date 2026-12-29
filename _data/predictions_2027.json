@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "episode": "2027 Predictions: D.O.T.'s Binary Scorecard",
+  "published_target": "2027-01-03",
+  "audit_date": "2027-12-31",
+  "scoring_rule": "Each prediction is a strictly binary YES/NO milestone resolved on or before 31 Dec 2027 23:59 UTC using primary public records. Graded HIT if the event occurs as defined, MISS otherwise; Brier score calculated against D.O.T.'s stamped probability.",
+  "predictions": [
+    {
+      "id": "P2027-01",
+      "title": "Artemis III crewed Earth-orbit docking rehearsal",
+      "statement": "NASA's Artemis III mission launches with crew aboard Orion and completes its planned Earth-orbit docking rehearsal in 2027.",
+      "dot_probability_yes": 0.32,
+      "stamp": "32% YES",
+      "grading_criteria": "YES if NASA launches a crewed Artemis III Orion flight between 1 Jan 2027 and 31 Dec 2027 UTC and officially confirms physical docking with a target vehicle in Earth orbit. Uncrewed tests or wet-dress rehearsals do not count."
+    },
+    {
+      "id": "P2027-02",
+      "title": "SpaceX orbital cryogenic propellant transfer",
+      "statement": "SpaceX completes an in-orbit cryogenic propellant transfer between two Starship vehicles in 2027.",
+      "dot_probability_yes": 0.55,
+      "stamp": "55% YES",
+      "grading_criteria": "YES if SpaceX or NASA confirms measurable transfer of liquid oxygen or liquid methane between two separate docked Starship spacecraft in Earth orbit during 2027. Internal header-to-main-tank transfers within a single vehicle do not count."
+    },
+    {
+      "id": "P2027-03",
+      "title": "1,000+ truly autonomous consumer home humanoids ship",
+      "statement": "More than 1,000 truly autonomous (non-teleoperated) consumer home humanoid robots ship to paying household customers in 2027.",
+      "dot_probability_yes": 0.16,
+      "stamp": "16% YES",
+      "grading_criteria": "'Truly autonomous' means bipedal humanoid robots performing at least three everyday household tasks (e.g., tidying, laundry folding, dish loading) in real customer homes without live human teleoperation for routine operation, verified by independent third-party reviews. 'Ship' means delivered to paying non-employee consumer households (cumulative across manufacturers > 1,000 units in 2027). Factory/warehouse pilots and teleoperated beta units do not count."
+    },
+    {
+      "id": "P2027-04",
+      "title": "Fortune 500 scraps flagship autonomous-agent rollout",
+      "statement": "At least one Fortune 500 company publicly scraps a flagship autonomous-agent rollout and reverts to deterministic software or human workflows in 2027.",
+      "dot_probability_yes": 0.78,
+      "stamp": "78% YES",
+      "grading_criteria": "'Flagship autonomous-agent rollout' means a customer-facing or core-operations AI agent deployment previously announced in a press release, earnings call, or major trade press by a 2026/2027 Fortune 500 company. YES if the company confirms via filing, earnings call, press release, or on-the-record reporting in at least two tier-1 outlets that the rollout was discontinued or rolled back to traditional software/human handling."
+    },
+    {
+      "id": "P2027-05",
+      "title": "Paid fully driverless highway rides across a major US metro",
+      "statement": "Waymo or Tesla operates paid, fully driverless (no safety driver inside the vehicle) highway rides open to the general public across a major US metro before year-end 2027.",
+      "dot_probability_yes": 0.62,
+      "stamp": "62% YES",
+      "grading_criteria": "'Major US metro' means a top-25 US Metropolitan Statistical Area by population (e.g., Los Angeles, San Francisco Bay Area, Phoenix, Dallas-Fort Worth, Austin, Miami, Atlanta). 'Highway rides' means routes using limited-access freeways/interstates (55+ mph). 'Paid, fully driverless' means open to paying public riders with zero human operator in the cabin and active (not suspended) on or before 31 Dec 2027."
+    },
+    {
+      "id": "P2027-06",
+      "title": "Chinese open-weight model holds #1 on main frontier leaderboard for 30+ days",
+      "statement": "An open-weight model released by a Chinese lab holds the #1 overall rank on the main frontier leaderboard for at least 30 cumulative days in 2027.",
+      "dot_probability_yes": 0.46,
+      "stamp": "46% YES",
+      "grading_criteria": "'Main frontier leaderboard' means Chatbot Arena (LMArena) Overall Text leaderboard (excluding style-control-only ties unless sole or tied #1 in official overall rating). 'Open-weight' means downloadable model weights publicly available under an open or permissive-weights license (e.g., Apache 2.0, MIT, or open community weights). Must hold #1 overall for >= 30 cumulative calendar days during 2027."
+    },
+    {
+      "id": "P2027-07",
+      "title": "AI maths breakthrough forces emergency cryptography patch",
+      "statement": "An AI-assisted mathematics breakthrough forces an emergency cryptography patch at a major bank, cloud provider, or widely deployed cryptographic library in 2027.",
+      "dot_probability_yes": 0.32,
+      "stamp": "32% YES",
+      "grading_criteria": "'Emergency cryptography patch' means an out-of-band security advisory or CVE-tracked emergency patch issued by a G-SIB bank, hyperscale cloud provider (AWS, Azure, GCP, Cloudflare), or core crypto library (OpenSSL, BoringSSL, libsodium) explicitly citing a newly discovered AI-assisted mathematical or cryptanalytic attack that weakens deployed encryption/signatures."
+    }
+  ],
+  "bonus_singularity": [
+    {
+      "id": "P2027-S1",
+      "statement": "Consensus agrees humanity crossed the Technological Singularity in 2027.",
+      "dot_probability_yes": 0.12,
+      "stamp": "12% YES",
+      "grading_criteria": "YES if a majority of major AI research labs and mainstream science publications declare in 2027 that recursive self-improvement / the Singularity has definitively begun."
+    },
+    {
+      "id": "P2027-S2",
+      "statement": "We already crossed the event horizon and are still arguing about it in the comments.",
+      "dot_probability_yes": 0.61,
+      "stamp": "61% YES",
+      "grading_criteria": "Editorial bonus stamp — audited via citizen poll and Tomorrow Gazette year-end review in December 2027."
+    }
+  ]
+}
