@@ -44,7 +44,7 @@ sources:
     accessed: 2026-10-16
   - id: S3
     title: "EHang announces operator certificates for EH216-S"
-    url: https://www.ehang.com/news/1198.html
+    url: https://web.archive.org/web/20261203234047/https://www.ehang.com/news/1198.html
     accessed: 2026-10-16
   - id: S4
     title: "EHang exports sandbox model to Vietnam amid China delay — Aviation Week"
